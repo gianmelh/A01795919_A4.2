@@ -1,5 +1,0 @@
-PASS: TC1.txt
-PASS: TC2.txt
-PASS: TC3.txt
-PASS: TC4.txt
-PASS: TC5.txt
