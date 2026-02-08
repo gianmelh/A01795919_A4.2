@@ -1,0 +1,7 @@
+Resultados
+n=1977
+media=250.784016
+mediana=247.000000
+moda=230.000000
+varianza_poblacional=20785.369132
+desv_estandar_poblacional=144.171319

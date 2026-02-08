@@ -1,0 +1,5 @@
+Media: 8.000000
+Mediana: 12.000000
+Moda: 0.000000
+Varianza Poblacional: 832.526316
+Desv. Estándar Poblacional: 28.853532

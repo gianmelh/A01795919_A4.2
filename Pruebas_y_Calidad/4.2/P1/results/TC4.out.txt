@@ -1,0 +1,7 @@
+Resultados
+n=12624
+media=149.002673
+mediana=147.750000
+moda=123.750000
+varianza_poblacional=17007.920843
+desv_estandar_poblacional=130.414420

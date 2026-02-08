@@ -1,0 +1,6 @@
+Ejecución P2 (A01795919_A4.2) - domingo,  8 de febrero de 2026, 16:20:45 CST
+OK: TC1.txt -> TC1.out.txt
+OK: TC2.txt -> TC2.out.txt
+OK: TC3.txt -> TC3.out.txt
+AVISO: Se ignoraron tokens no numéricos en TC4.txt: ABC, ERR, VAL
+OK: TC4.txt -> TC4.out.txt
