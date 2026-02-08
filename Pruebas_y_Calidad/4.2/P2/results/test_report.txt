@@ -1,0 +1,9 @@
+P2 - Test Report
+Total: 4
+Passed: 4
+Failed: 0
+
+Evidencia:
+- Se generaron archivos TC1.out.txt a TC4.out.txt en results/
+- Se almacenó la ejecución en consola en console_execution.txt
+- Pylint: 10.00/10 (ver pylint_report.txt)
