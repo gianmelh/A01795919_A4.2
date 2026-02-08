@@ -45,9 +45,8 @@ def population_std_dev(data: List[float]) -> float:
 
 def main() -> None:
     """Función principal."""
-    pass
+    return
 
 
 if __name__ == "__main__":
     main()
-
